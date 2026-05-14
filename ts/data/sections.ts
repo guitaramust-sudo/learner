@@ -16,8 +16,6 @@ export const Sections: Section[] = [
   },
 ];
 
-//2
-
 export interface Section {
   name: string;
   themes: Theme[];
