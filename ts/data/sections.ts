@@ -16,7 +16,7 @@ export const Sections: Section[] = [
   },
 ];
 
-//1
+//2
 
 export interface Section {
   name: string;
