@@ -1,12 +1,12 @@
 import { themes } from "../themes.js";
 export const Sections = [
     {
-        name: "Computer Science & Networking",
+        name: "КМ 3",
         themes: [
             {
                 id: "networking",
                 count: 45,
-                name: "Networking & Security",
+                name: "Вопросы",
                 color: themes.common,
                 items: getItemLoader("networking"),
             },
