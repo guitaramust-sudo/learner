@@ -356,7 +356,6 @@ export const data: TestItem[] = [
       .text("DDoS: Multiple compromised computers (botnet) flood a server"),
   ),
 
-  // 32
   new TestItemSelfCheck(
     32,
     "What is a firewall? What can filters be based on?",
